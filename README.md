@@ -1,5 +1,24 @@
 # Minicraft-Rust v2.2.5
 
+<p align="center"><img src="docs/media/banner.svg" alt="MINICRAFT RUST" width="100%"></p>
+
+<p align="center"><strong>基于 Minicraft+ 的 Rust 游戏实现，保留经典固定世界，并探索 Infdev 实验模式。</strong></p>
+
+<p align="center">
+  <a href="https://github.com/Zaxaerith/Minicraft-Rust/releases/tag/v2.2.5"><img alt="Published release" src="https://img.shields.io/github/v/release/Zaxaerith/Minicraft-Rust?style=flat-square&amp;include_prereleases"></a>
+  <a href="https://github.com/Zaxaerith/Minicraft-Rust/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/Zaxaerith/Minicraft-Rust/actions/workflows/ci.yml/badge.svg?branch=main"></a>
+  <a href="LICENSE"><img alt="Code license: GPL-3.0-only" src="https://img.shields.io/badge/code%20license-GPL--3.0--only-506779?style=flat-square"></a>
+  <img alt="Rust" src="https://img.shields.io/badge/language-Rust-b7410e?style=flat-square&amp;logo=rust">
+  <img alt="Target platform" src="https://img.shields.io/badge/platform-Windows%20x64-0078D4?style=flat-square">
+  <img alt="Infdev experimental" src="https://img.shields.io/badge/Infdev-experimental-b38a42?style=flat-square">
+</p>
+<p align="center"><a href="https://github.com/Zaxaerith/Minicraft-Rust/releases/tag/v2.2.5"><strong>下载已发布版本</strong></a> · <a href="https://github.com/Zaxaerith/Minicraft-Rust/releases">发行记录</a> · <a href="https://github.com/Zaxaerith/Minicraft-Rust/issues">反馈问题</a></p>
+<p align="center">采集与合成 · 生存与探索 · Java 存档导入 · Infdev 实验</p>
+
+当前 v2.2.5 为预览发行；仅维护 Windows x64。Infdev 仍为实验功能。
+
+---
+
 [Minicraft-Rust](https://github.com/Zaxaerith/Minicraft-Rust) 是基于
 [Minicraft+](https://github.com/MinicraftPlus/minicraft-plus-revived) 的 Rust 游戏实现，
 目前只维护 **Windows x64（MSVC）**。以 Java 2.2.4 的兼容修复为基础，移植传统固定地图的
